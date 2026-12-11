@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-11",
+    "field": "计算机科学",
+    "concept": "一致性哈希（Consistent Hashing）",
+    "title": "灯塔与守夜人"
+  },
+  {
     "date": "2026-12-10",
     "field": "物理",
     "concept": "法拉第效应（Faraday Effect）——磁光效应中偏振面的磁致旋转",
