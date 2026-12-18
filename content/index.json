@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-19",
+    "field": "计算机科学",
+    "concept": "最短路径问题中的负权边与贝尔曼-福特算法（Negative-Weight Edges & Bellman-Ford Algorithm）",
+    "title": "倒贴钱的驿道"
+  },
+  {
     "date": "2026-12-18",
     "field": "物理",
     "concept": "安德森局域化（Anderson Localization）",
