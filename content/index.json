@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-27",
+    "field": "计算机科学",
+    "concept": "逻辑时钟与向量时钟（Logical Clocks & Vector Clocks）——分布式系统中事件因果顺序的判定",
+    "title": "三位钟表匠与看不见的先后"
+  },
+  {
     "date": "2026-12-26",
     "field": "物理学",
     "concept": "超辐射（Superradiance）",
